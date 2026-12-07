@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Browser window with a page layout</title>
+  <desc id="d">Illustration of a browser window showing a navigation bar, a hero area and a row of cards.</desc>
+  <rect width="520" height="360" fill="#e8f6f3"/>
+  <rect x="50" y="40" width="420" height="280" rx="14" fill="#ffffff" stroke="#153a63" stroke-width="4"/>
+  <path d="M50 54a14 14 0 0 1 14-14h392a14 14 0 0 1 14 14v22H50z" fill="#153a63"/>
+  <g fill="#ffd98a"><circle cx="72" cy="58" r="5"/></g><circle cx="90" cy="58" r="5" fill="#8edcc7"/><circle cx="108" cy="58" r="5" fill="#e8f6f3"/>
+  <rect x="130" y="50" width="260" height="16" rx="8" fill="#2c6a86"/>
+  <rect x="66" y="92" width="388" height="26" rx="6" fill="#2a8f94"/>
+  <g fill="#e8f6f3"><rect x="76" y="101" width="50" height="8" rx="4"/><rect x="140" y="101" width="50" height="8" rx="4"/><rect x="204" y="101" width="50" height="8" rx="4"/><rect x="268" y="101" width="50" height="8" rx="4"/></g>
+  <rect x="66" y="130" width="388" height="82" rx="8" fill="#18285a"/>
+  <rect x="82" y="146" width="170" height="14" rx="7" fill="#e8f6f3"/><rect x="82" y="168" width="120" height="9" rx="4.5" fill="#8edcc7"/><rect x="82" y="186" width="64" height="16" rx="8" fill="#ffd98a"/>
+  <path d="M330 212 L370 160 L400 190 L420 170 L454 212 Z" fill="#4fb0a5"/>
+  <g>
+    <rect x="66" y="226" width="120" height="80" rx="8" fill="#8edcc7"/><rect x="200" y="226" width="120" height="80" rx="8" fill="#4fb0a5"/><rect x="334" y="226" width="120" height="80" rx="8" fill="#2a8f94"/>
+    <g fill="#153a63" opacity=".75"><rect x="76" y="278" width="70" height="8" rx="4"/><rect x="210" y="278" width="70" height="8" rx="4"/><rect x="344" y="278" width="70" height="8" rx="4"/></g>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#153a63" text-anchor="middle"><text x="260" y="344">HTML &#183; CSS &#183; Bootstrap &#183; JavaScript</text></g>
+</svg>
