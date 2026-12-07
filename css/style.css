@@ -25,7 +25,7 @@ body { font-family: system-ui, "Segoe UI", Roboto, sans-serif; line-height: 1.7;
 .page-title { background: var(--ocean); color: #fff; padding: 2.5rem 0; }
 .card { transition: transform .2s ease, box-shadow .2s ease; }
 .card:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.15); }
-.card-img-top { background: var(--sky); }
+.card-img-top { background: var(--sky); width: 100%; aspect-ratio: 13 / 9; object-fit: cover; object-position: 50% 20%; }
 figure figcaption { font-size: .9rem; color: var(--bs-secondary-color); text-align: center; }
 .ratio iframe { border: 0; }
 .timeline { border-left: 3px solid var(--teal); padding-left: 1.25rem; }
