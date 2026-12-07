@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration of a pale high altitude balloon carrying a small payload box with an antenna over rolling teal hills ">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18285a"/><stop offset=".5" stop-color="#2c6a86"/><stop offset="1" stop-color="#86d0c0"/></linearGradient>
+    <radialGradient id="bal" cx=".4" cy=".3" r=".85"><stop offset="0" stop-color="#fdf0d8"/><stop offset=".6" stop-color="#f9d9ab"/><stop offset="1" stop-color="#f4a468"/></radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+
+  <!-- balloon -->
+  <ellipse cx="400" cy="122" rx="84" ry="78" fill="url(#bal)"/>
+  <ellipse cx="438" cy="80" rx="26" ry="14" fill="#fff" opacity=".35" transform="rotate(25 438 80)"/>
+
+  <!-- cords -->
+  <g stroke="#e2a874" stroke-width="2"><line x1="340" y1="177" x2="394" y2="288"/><line x1="372" y1="196" x2="396" y2="288"/><line x1="428" y1="196" x2="404" y2="288"/><line x1="460" y1="177" x2="406" y2="288"/></g>
+
+  <!-- payload box (simplified) -->
+  <!-- payload box: viewed from below (it sits above the horizon), so the underside shows, not the top -->
+  <polygon points="376,298 400,288 400,314 376,324" fill="#c8975a"/>
+  <polygon points="400,288 424,298 424,324 400,314" fill="#a47638"/>
+  <polygon points="400,314 424,324 400,334 376,324" fill="#7a5628"/>
+
+  <!-- hills -->
+  <path d="M0 340 Q120 318 240 340 T480 346 T800 332 V450 H0Z" fill="#8edcc7"/>
+  <path d="M230 352 Q320 338 410 352 Z" fill="#4c9fb0" opacity=".9"/>
+  <path d="M0 376 Q110 346 240 372 T470 372 T800 358 V450 H0Z" fill="#4fb0a5"/>
+  <path d="M0 402 Q150 372 320 400 T620 396 T800 384 V450 H0Z" fill="#2a8f94"/>
+  <path d="M0 430 Q200 404 420 428 T800 416 V450 H0Z" fill="#153a63"/>
+</svg>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VR swimming and photo-hunt museum exhibit built in Unreal Engine from NOAA data.">
+  <title>Hilo Bay VR | David's Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">David&nbsp;|&nbsp;Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="hab.html">HAB Project</a></li>
+          <li class="nav-item"><a class="nav-link active" href="hilo-bay.html" aria-current="page">Hilo Bay VR</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><button id="themeToggle" class="btn btn-sm btn-outline-light" type="button" aria-pressed="false">Dark mode</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="page-title"><div class="container"><h1 class="h2 mb-1">Hilo Bay Interactive Project</h1><p class="mb-0 lead">An underwater VR experience built from real data</p></div></header>
+  <main id="content">
+
+    <section class="container py-5">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-7">
+          <h2>The idea</h2>
+          <p>The Hilo Bay Interactive Project is a VR swimming and photo-hunt game for a museum exhibit. Visitors put on a headset, choose a dive area, and swim through a recreated underwater Hilo Bay to find and photograph marine life. The experience has to run standalone on a Meta Quest 3, so everything is built with performance in mind.</p>
+          <h2 class="mt-4">How the world is built</h2>
+          <ul>
+            <li><strong>Terrain:</strong> a greyscale heightmap made from NOAA lidar data, imported into Unreal Engine 5.</li>
+            <li><strong>Habitat:</strong> NOAA benthic habitat data guides where coral, sand and other bottom types appear.</li>
+            <li><strong>Automation:</strong> Unreal's Procedural Content Generation (PCG) scatters assets automatically, because time is limited.</li>
+            <li><strong>Assets:</strong> a workflow for realistic coral, shell and fish meshes, including image-to-3D tools.</li>
+          </ul>
+          <a class="btn btn-primary" href="https://github.com/md85-web/Hawaii-Dive" target="_blank" rel="noopener">Open the GitHub repository</a>
+        </div>
+        <div class="col-lg-5">
+          <figure>
+            <img class="img-fluid rounded border" src="images/bay-map.svg" alt="Schematic of Hilo Bay with four dive zones labeled A to D" width="520" height="360">
+            <figcaption>Schematic only: zone positions are illustrative, not geographic.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt py-5">
+      <div class="container">
+        <h2 class="mb-3">Explore the dive zones</h2>
+        <p>The player picks a dive area from a central hub on land, then loads into a smaller map. Select a zone to read about it.</p>
+        <div class="btn-group mb-3 flex-wrap" role="group" aria-label="Dive zone selector">
+          <button type="button" class="btn btn-outline-primary zone-btn active" data-zone="A">Zone A</button>
+          <button type="button" class="btn btn-outline-primary zone-btn" data-zone="B">Zone B</button>
+          <button type="button" class="btn btn-outline-primary zone-btn" data-zone="C">Zone C</button>
+          <button type="button" class="btn btn-outline-primary zone-btn" data-zone="D">Zone D</button>
+        </div>
+        <div id="zoneOutput" class="card card-body" aria-live="polite">
+          <h3 class="h5">Zone A: Carlsmith / Four Mile</h3>
+          <p class="mb-0">Shallow, sheltered shoreline area on the Hilo side of the bay. Good for testing basic swimming controls and fish behavior.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <h2 class="mb-3">Project summary</h2>
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle">
+          <caption>Key facts</caption>
+          <tbody>
+            <tr><th scope="row" class="w-25">Engine</th><td>Unreal Engine 5</td></tr>
+            <tr><th scope="row">Platform</th><td>Meta Quest 3, standalone (Android)</td></tr>
+            <tr><th scope="row">Data</th><td>NOAA topobathy lidar and benthic habitat data</td></tr>
+            <tr><th scope="row">Dive zones</th><td>A: Carlsmith / Four Mile &middot; B: Onekahakaha &middot; C: Puhi Bay &middot; D: Blonde Reef</td></tr>
+            <tr><th scope="row">Visitor flow</th><td>Each museum visitor gets a fresh start; no saved user profiles</td></tr>
+            <tr><th scope="row">Hub</th><td>On-land area for choosing a zone (contents still being decided)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2 class="mt-5 mb-3">Watch: Onekahakaha reef (Zone B)</h2>
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/dxqcF97ja00" title="Onekahakaha Beach Exploration, underwater in Hilo" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <p class="small text-body-secondary mt-2">Reference footage: <a href="https://www.youtube.com/watch?v=dxqcF97ja00" target="_blank" rel="noopener">Onekahakaha Beach Exploration</a> by Haole Diver on YouTube, showing the real reef where Zone B is set. This is not footage of my game.</p>
+    </section>
+
+  </main>
+  <button id="backTop" class="btn btn-accent btn-warning back-top" type="button" aria-label="Back to top">&uarr; Top</button>
+  <footer class="py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; 2026 David. Built for WEB200 at UH Hilo. Educational project.</p>
+      <p class="mb-0"><a href="https://github.com/md85-web/UHAC-HAFlight-Computer" target="_blank" rel="noopener">HAB flight computer on GitHub</a> &middot; <a href="#content">Back to top</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script/main.js"></script>
+</body>
+</html>

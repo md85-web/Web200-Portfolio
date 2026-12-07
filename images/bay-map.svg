@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-label="Simplified schematic of Hilo Bay with four dive zones A to D">
+  <rect width="520" height="360" fill="#7fd0d6"/>
+  <path d="M0 0 H520 V70 Q430 110 360 90 Q260 60 170 110 Q80 150 0 120Z" fill="#c9b68a"/>
+  <circle cx="120" cy="165" r="22" fill="#0b3d5c"/><text x="120" y="171" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#fff">A</text>
+  <circle cx="250" cy="150" r="22" fill="#0b3d5c"/><text x="250" y="156" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#fff">B</text>
+  <circle cx="380" cy="165" r="22" fill="#0b3d5c"/><text x="380" y="171" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#fff">C</text>
+  <circle cx="300" cy="270" r="22" fill="#0b3d5c"/><text x="300" y="276" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#fff">D</text>
+  <path d="M0 330 Q130 300 260 330 T520 320 V360 H0Z" fill="#0e8a8f"/>
+</svg>

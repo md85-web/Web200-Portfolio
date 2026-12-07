@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="All projects with a category filter.">
+  <title>Projects | David's Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">David&nbsp;|&nbsp;Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="hab.html">HAB Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="hilo-bay.html">Hilo Bay VR</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><button id="themeToggle" class="btn btn-sm btn-outline-light" type="button" aria-pressed="false">Dark mode</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="page-title"><div class="container"><h1 class="h2 mb-1">Projects</h1><p class="mb-0 lead">Filter by category</p></div></header>
+  <main id="content">
+
+    <section class="container py-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+        <div class="btn-group" role="group" aria-label="Filter projects">
+          <button type="button" class="btn btn-outline-primary active" data-filter="all">All</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="hardware">Hardware</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="vr">VR / Games</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="research">Research</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="web">Web</button>
+        </div>
+        <p id="projectCount" class="mb-0 text-body-secondary" aria-live="polite">4 projects shown</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6" data-category="hardware">
+          <div class="card h-100"><img src="images/hab-diagram.svg" class="card-img-top" alt="High altitude balloon flight train diagram" width="640" height="560">
+            <div class="card-body"><h2 class="h4 card-title">HAB Flight Computer</h2><span class="badge text-bg-secondary mb-2">Hardware</span>
+              <p class="card-text">Pico-based flight computer with LoRa telemetry for a high altitude balloon.</p><a href="hab.html" class="btn btn-primary">Details</a> <a href="https://github.com/md85-web/UHAC-HAFlight-Computer" class="btn btn-outline-primary" target="_blank" rel="noopener">GitHub</a></div></div>
+        </div>
+        <div class="col-md-6" data-category="vr">
+          <div class="card h-100"><img src="images/bay-map.svg" class="card-img-top" alt="Schematic of Hilo Bay dive zones" width="520" height="360">
+            <div class="card-body"><h2 class="h4 card-title">Hilo Bay Interactive Project</h2><span class="badge text-bg-secondary mb-2">VR / Games</span>
+              <p class="card-text">Unreal Engine VR swimming and photo-hunt experience for a museum exhibit.</p><a href="hilo-bay.html" class="btn btn-primary">Details</a> <a href="https://github.com/md85-web/Hawaii-Dive" class="btn btn-outline-primary" target="_blank" rel="noopener">GitHub</a></div></div>
+        </div>
+        <div class="col-md-6" data-category="research">
+          <div class="card h-100"><img src="images/hero.svg" class="card-img-top" alt="Decorative illustration of a balloon above the bay" width="800" height="450">
+            <div class="card-body"><h2 class="h4 card-title">Hawaiian Language NLP</h2><span class="badge text-bg-secondary mb-2">Research</span>
+              <p class="card-text">Evaluating and fine-tuning large language models for Hawaiian and English-to-Hawaiian translation tasks on a university HPC cluster.</p><a href="resume.html" class="btn btn-primary">See experience</a> <a href="https://github.com/uhhilo/hawlm" class="btn btn-outline-primary" target="_blank" rel="noopener">GitHub</a></div></div>
+        </div>
+        <div class="col-md-6" data-category="web">
+          <div class="card h-100"><img src="images/hero.svg" class="card-img-top" alt="Decorative illustration of a balloon above the bay" width="800" height="450">
+            <div class="card-body"><h2 class="h4 card-title">This Portfolio Site</h2><span class="badge text-bg-secondary mb-2">Web</span>
+              <p class="card-text">Responsive multi-page site built with HTML, CSS, Bootstrap and JavaScript.</p><a href="index.html" class="btn btn-primary">Home</a></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <button id="backTop" class="btn btn-accent btn-warning back-top" type="button" aria-label="Back to top">&uarr; Top</button>
+  <footer class="py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; 2026 David. Built for WEB200 at UH Hilo. Educational project.</p>
+      <p class="mb-0"><a href="https://github.com/md85-web/UHAC-HAFlight-Computer" target="_blank" rel="noopener">HAB flight computer on GitHub</a> &middot; <a href="#content">Back to top</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script/main.js"></script>
+</body>
+</html>
