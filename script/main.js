@@ -1,29 +1,6 @@
-/* Site-wide JavaScript: theme toggle, back-to-top, project filter, zone selector, form validation */
+/* Site-wide JavaScript: back-to-top, project filter, zone selector, form validation */
 (function () {
   "use strict";
-
-  /* 1. Dark / light theme toggle, remembered with localStorage */
-  var root = document.documentElement;
-  function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
-  function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } }
-  var saved = safeGet("theme");
-  if (saved) { root.setAttribute("data-bs-theme", saved); }
-  var toggle = document.getElementById("themeToggle");
-  function updateToggle() {
-    if (!toggle) return;
-    var dark = root.getAttribute("data-bs-theme") === "dark";
-    toggle.textContent = dark ? "Light mode" : "Dark mode";
-    toggle.setAttribute("aria-pressed", String(dark));
-  }
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-bs-theme") === "dark" ? "light" : "dark";
-      root.setAttribute("data-bs-theme", next);
-      safeSet("theme", next);
-      updateToggle();
-    });
-    updateToggle();
-  }
 
   /* 2. Back-to-top button appears after scrolling */
   var back = document.getElementById("backTop");
